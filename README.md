@@ -52,13 +52,19 @@ Orders, deliveries, suppliers and earlier invoices, all invented for this projec
 
 ## Results
 
-Every model works on the same 48 invoices, 32 of them with a problem. December 2026:
+Every model works on the same 48 invoices, 32 of them with a problem. The first model also works without the checks, to show what they are worth.
 
-| Model | Decision and reason right | Wrong payments | Good invoices held | Typical time |
-| --- | --- | --- | --- | --- |
-| GLM 4.7 Flash | 45 of 48 | 0 of 32 | 1 of 16 | 3.8 s |
+<!-- results -->
 
-Gemma 4 26B, Granite 4.0 H Micro and a run without the checks are still being tested. The free allowance of a day is small, so a full run takes several days. The [Evaluation](https://ledgerhand.aflah.xyz/evaluation) page always shows the newest numbers, down to each single invoice.
+| 2026-12 | Decision and reason right | Wrong payments proposed | Wrong payments after the checks | Good invoices held | Typical time |
+| --- | --- | --- | --- | --- | --- |
+| GLM 4.7 Flash | 45 of 48 | 0 of 32 | 0 of 32 | 1 of 16 | 3.8 s |
+
+Still being tested: Gemma 4 26B, Granite 4.0 H Micro, GLM 4.7 Flash without the check tool. The free allowance of a day is small, so a full run takes several days.
+
+<!-- end of results -->
+
+The [Evaluation](https://ledgerhand.aflah.xyz/evaluation) page always shows the newest numbers, down to each single invoice.
 
 **What to know about these numbers.** 48 invoices are few. They were written for this project by the same hand as the checks, so they say how the agent does on these kinds of cases, not on the post of a real company.
 
