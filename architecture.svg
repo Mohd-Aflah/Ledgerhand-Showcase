@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Public Sans, Segoe UI, Arial, sans-serif" font-size="15">
+<style>.b{fill:#fff;stroke:#9dbac1;stroke-width:1.5}.g{fill:#d8eaee}.t{fill:#17232d;font-weight:650}.s{fill:#4c5f64;font-size:13px}.l{stroke:#0f5568;stroke-width:2;fill:none;marker-end:url(#a)}.d{stroke:#0f5568;stroke-width:1.5;stroke-dasharray:5 5;fill:none;marker-end:url(#a)}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0l10 5-10 5z" fill="#0f5568"/></marker></defs>
+<rect width="960" height="420" fill="#f4f8f8"/>
+<rect class="b" x="24" y="88" width="128" height="104" rx="4"/><text class="t" x="88" y="122" text-anchor="middle">Invoice</text><text class="s" x="88" y="145" text-anchor="middle">table, letter</text><text class="s" x="88" y="163" text-anchor="middle">or mail</text>
+<rect class="g" x="200" y="40" width="256" height="200" rx="10"/><text class="t" x="220" y="70">The agent</text><text class="s" x="220" y="92">an open language model in a loop</text>
+<rect class="b" x="220" y="108" width="216" height="112" rx="8"/><text class="t" x="236" y="134">Tools that only read</text><text class="s" x="236" y="157">find supplier, get order,</text><text class="s" x="236" y="175">find invoices, check,</text><text class="s" x="236" y="193">propose</text>
+<rect class="b" x="504" y="88" width="196" height="104" rx="8"/><text class="t" x="602" y="122" text-anchor="middle">Fixed checks</text><text class="s" x="602" y="145" text-anchor="middle">eight checks in code,</text><text class="s" x="602" y="163" text-anchor="middle">can stop a payment</text>
+<rect class="b" x="748" y="88" width="188" height="104" rx="8"/><text class="t" x="842" y="122" text-anchor="middle">A person signs</text><text class="s" x="842" y="145" text-anchor="middle">two for large amounts,</text><text class="s" x="842" y="163" text-anchor="middle">the checks run again</text>
+<path class="l" d="M152 140H196"/><path class="l" d="M456 140H500"/><path class="l" d="M700 140H744"/>
+<rect class="b" x="200" y="304" width="256" height="88" rx="8"/><text class="t" x="328" y="336" text-anchor="middle">Books</text><text class="s" x="328" y="359" text-anchor="middle">suppliers, orders, deliveries,</text><text class="s" x="328" y="377" text-anchor="middle">booked invoices</text>
+<rect class="b" x="504" y="304" width="432" height="88" rx="8"/><text class="t" x="720" y="336" text-anchor="middle">Activity log</text><text class="s" x="720" y="359" text-anchor="middle">every step, check and signature, each entry with</text><text class="s" x="720" y="377" text-anchor="middle">the fingerprint of the one before</text>
+<path class="d" d="M328 304V244"/><path class="d" d="M430 304L520 196"/><path class="d" d="M622 192V300"/><path class="d" d="M842 192V300"/>
+</svg>
