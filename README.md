@@ -79,6 +79,8 @@ The [Evaluation](https://ledgerhand.aflah.xyz/evaluation) page always shows the 
 
 ## Documentation
 
+Read the [research paper](https://ledgerhand.aflah.xyz/docs/paper): question, method, data, results, failures and references.
+
 The full documentation is on the website: [overview](https://ledgerhand.aflah.xyz/docs/overview), [how to use it](https://ledgerhand.aflah.xyz/docs/using), [architecture](https://ledgerhand.aflah.xyz/docs/architecture), [the agent](https://ledgerhand.aflah.xyz/docs/agent), [the fixed checks](https://ledgerhand.aflah.xyz/docs/checks), [evaluation](https://ledgerhand.aflah.xyz/docs/evaluation), [security](https://ledgerhand.aflah.xyz/docs/security), [API](https://ledgerhand.aflah.xyz/docs/api), [operations](https://ledgerhand.aflah.xyz/docs/operations) and [limits](https://ledgerhand.aflah.xyz/docs/limits).
 
 <div align="center">
